@@ -75,7 +75,7 @@ export async function resumir({ titulo, texto }) {
 
   try {
     const r = await anthropic.messages.create({
-      model: 'claude-opus-5',
+      model: 'claude-opus-5-6',
       /* Folga pro raciocínio. O resumo em si tem 200 caracteres, mas o modelo
          pensa antes, e esses tokens contam aqui: apertado demais, ele para no
          meio e a resposta chega sem o bloco de texto — nulo silencioso. */
